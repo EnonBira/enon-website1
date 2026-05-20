@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BIEN IT Solutions</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #0a3d62;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAV */
+nav {
+    background: #333;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #00a8ff;
+}
+
+/* MAIN */
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* SERVICES GRID */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.services div {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* FORM */
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    margin-top: 10px;
+    padding: 12px;
+    background: #0a3d62;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+
+form button:hover {
+    background: #074173;
+}
+
+/* FOOTER */
+footer {
+    background: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 22px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>BIEN IT SOLUTIONS</h1>
+    <p> <em> <b>Your Trusted Partner in IT Services </b> </em></p>
+    <p>Computer Software, Hardware & Digital Solutions</p>
+    <h2><marquee>0705661027/0785996408 Email:biraenon2@gmail.com</marquee></h2>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        BIEN IT Solutions, located in Luwero, provides professional IT services 
+        including software installation, hardware repair, networking, and digital publications.
+    </p>
+<br/>
+    <p><strong>Director:</strong> Bira Enon</p> <img src="enon.jpg" width="100" height="110"  style="border-radius: 50%; border: 3px solid blue;"/>
+    <p><strong>Email:</strong> biraenon2@gmail.com</p>
+    <p><strong>Contact:</strong> 0705661027</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div>Software Installation <img src="instal.jpg" width="100" height="110"  style="border-radius: 50%; border: 3px solid blue;"/></div>
+        <div>Website Development and Maintenance <img src="web.jpg" width="100" height="110"  style="border-radius: 50%; border: 3px solid blue;"/></div>
+        <div>Hardware Repair and Maintenance <img src="repair.jpg" width="100" height="110"  style="border-radius: 50%; border: 3px solid blue;"/></div>
+        <div>Networking and InternetSetup <img src="internet.jpg" width="100" height="110"  style="border-radius: 50%; border: 3px solid blue;"/></div>
+        <div>Digital Publications (Posters,Flyers,Documents) <img src="graphics.jpg" width="100" height="110"  style="border-radius: 50%; border: 3px solid blue;"/></div>
+        <div>System Development <img src="system.jpg" width="100" height="110"  style="border-radius: 50%; border: 3px solid blue;"/></div>
+        <div>IT Consultancy <img src="consult.jpg" width="100" height="110"  style="border-radius: 50%; border: 3px solid blue;"/></div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <!-- REPLACE ACTION LINK WITH YOUR FORMSPREE URL -->
+    <form action="https://formspree.io/f/xaqvbeoq" method="POST">
+
+        <label>Full Name</label>
+        <input type="text" name="name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Message</label>
+        <textarea name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+</section>
+
+</main>
+
+<footer>
+    <p><marquee>&copy; 2026 BIEN IT Solutions | Luwero</marquee></p>
+</footer>
+
+</body>
+</html>
+
